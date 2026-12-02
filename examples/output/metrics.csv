@@ -1,0 +1,3 @@
+model,latent_dimensions,test_reconstruction_mse,test_reconstruction_mae,heldout_donor_probe_balanced_accuracy
+Deep autoencoder,8,0.7159466730990993,0.6084081176867346,0.7736777821496491
+PCA,8,0.7118138307859664,0.6138296421505811,0.8125327890353466

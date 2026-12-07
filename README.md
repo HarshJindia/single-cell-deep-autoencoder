@@ -1,8 +1,8 @@
-# Single-cell deep autoencoder
+# Single cell deep autoencoder
 
 **Deep learning · representation learning · donor-aware validation · NumPy**
 
-A fully connected autoencoder implemented from scratch to explore single-cell dimensionality reduction. The model uses a four-layer neural network, explicit backpropagation and mini-batch Adam. A deterministic synthetic count dataset makes the workflow reproducible without private data or external downloads.
+I built this example to understand how an autoencoder learns a lower dimensional representation of single cell data. It uses a fully connected neural network, explicit backpropagation and mini-batch Adam in NumPy. The dataset is simulated so the code can run without external downloads.
 
 ![Autoencoder learning and held-out evaluation](examples/output/overview.svg)
 
@@ -33,7 +33,7 @@ The donor partitions are mutually exclusive. Feature standardization, PCA and th
 | Deep autoencoder | 8 | 0.7159 | 0.7737 |
 | PCA | 8 | 0.7118 | 0.8125 |
 
-The autoencoder learned a compressed nonlinear representation, but PCA slightly outperformed it on reconstruction MSE and downstream balanced accuracy in this simulated example. This is why the project retains an equivalent-dimensional linear baseline rather than assuming that a neural network will always improve the result. The two held-out simulated donors do not establish generalization to real biological cohorts.
+The autoencoder learned an eight dimensional representation, but PCA gave slightly lower reconstruction error and better classification accuracy. Both models have the same latent dimensions. These findings are from simulated donors and would need to be tested on real datasets.
 
 ## Quick start
 
